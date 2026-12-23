@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:36:00Z",
+  "updated_at": "2026-12-23T14:53:19Z",
   "official_server": {
-    "name_primary": "Kuyland",
+    "name_primary": "Nexvorin",
     "name_accent": "Roleplay",
     "tagline": "PLAY • ROLEPLAY • TOGETHER",
-    "ip": "43.173.8.122",
-    "port": 7777,
+    "ip": "104.234.180.159",
+    "port": 9780,
     "password": "",
     "version": "0.3.DL-R1",
     "maintenance": false,
