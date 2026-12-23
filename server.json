@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T14:53:19Z",
+  "updated_at": "2026-12-23T14:58:45Z",
   "official_server": {
     "name_primary": "Nexvorin",
     "name_accent": "Roleplay",
@@ -13,8 +13,8 @@
     "maintenance_message": "Server official sedang dalam pemeliharaan berkala. Silakan coba lagi beberapa saat."
   },
   "links": {
-    "discord": "https://discord.gg/kuyland",
-    "website": "https://kuyland.id"
+    "discord": "",
+    "website": ""
   },
   "defaults": {
     "default_nickname": "AndroidUser"
