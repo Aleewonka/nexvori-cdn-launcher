@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T14:58:45Z",
+  "updated_at": "2026-12-25T16:20:51Z",
   "official_server": {
     "name_primary": "Nexvorin",
     "name_accent": "Roleplay",
     "tagline": "PLAY • ROLEPLAY • TOGETHER",
-    "ip": "104.234.180.159",
-    "port": 9780,
+    "ip": "31.56.43.117",
+    "port": 7777,
     "password": "",
     "version": "0.3.DL-R1",
     "maintenance": false,
